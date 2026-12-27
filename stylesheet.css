@@ -1,0 +1,8 @@
+.hot-reload-indicator-busy {
+    opacity: 140;
+}
+
+.hot-reload-status-item {
+    font-size: 0.9em;
+    opacity: 200;
+}

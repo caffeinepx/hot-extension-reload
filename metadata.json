@@ -1,0 +1,18 @@
+{
+  "uuid": "hot-extension-reload@hot-extension-reload.local",
+  "name": "Hot Extension Reload",
+  "description": "On-demand hot reload for updated or modified extensions and live discovery of manually installed extensions without logging out.",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.hot-extension-reload",
+  "url": "https://github.com/caffeinepx/hot-extension-reload",
+  "version": 1,
+  "version-name": "1.0.0"
+}

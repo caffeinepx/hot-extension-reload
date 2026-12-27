@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.hot-extension-reload" path="/org/gnome/shell/extensions/hot-extension-reload/">
+    <key name="show-indicator" type="b">
+      <default>true</default>
+      <summary>Show top bar tray icon</summary>
+      <description>Display a panel indicator in the GNOME top bar to inspect and trigger hot reloads.</description>
+    </key>
+
+    <key name="indicator-position" type="s">
+      <choices>
+        <choice value="left"/>
+        <choice value="center"/>
+        <choice value="right"/>
+      </choices>
+      <default>'right'</default>
+      <summary>Top bar icon position</summary>
+      <description>Which box of the GNOME top bar to place the tray indicator in.</description>
+    </key>
+
+    <key name="enable-shortcut" type="b">
+      <default>true</default>
+      <summary>Enable keyboard shortcut</summary>
+      <description>Allow triggering a hot reload using a global keyboard shortcut.</description>
+    </key>
+
+    <key name="reload-shortcut" type="as">
+      <default>['&lt;Super&gt;&lt;Shift&gt;r']</default>
+      <summary>Hot reload keyboard shortcut</summary>
+      <description>Global keybinding accelerator(s) to trigger hot reloading updated and manually installed extensions.</description>
+    </key>
+
+    <key name="auto-enable-new" type="b">
+      <default>false</default>
+      <summary>Auto-enable newly discovered extensions</summary>
+      <description>Automatically enable newly found manually installed extensions after loading them.</description>
+    </key>
+
+    <key name="auto-compile-schemas" type="b">
+      <default>true</default>
+      <summary>Automatically compile GSettings schemas</summary>
+      <description>Run glib-compile-schemas automatically when an updated or manually installed extension has missing or outdated compiled schemas.</description>
+    </key>
+
+    <key name="unload-removed" type="b">
+      <default>true</default>
+      <summary>Unload removed extensions</summary>
+      <description>Unload user extensions whose directories have been manually deleted from disk.</description>
+    </key>
+
+    <key name="show-notifications" type="b">
+      <default>true</default>
+      <summary>Show summary notifications</summary>
+      <description>Display a desktop notification summarizing reloaded, updated, newly discovered, or failed extensions.</description>
+    </key>
+  </schema>
+</schemalist>
